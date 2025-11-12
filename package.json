@@ -1,0 +1,26 @@
+{
+  "name": "starcrossed",
+  "displayName": "starcrossed",
+  "description": "starcrossedsagittario's theme for codium!",
+  "version": "0.0.1",
+  "publisher": "StarcrossedSagittario",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/StarcrossedSagittario/starcrossed"
+  },
+  "engines": {
+    "vscode": "^1.105.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "starcrossed",
+        "uiTheme": "vs-dark",
+        "path": "./themes/starcrossed-color-theme.json"
+      }
+    ]
+  }
+}
